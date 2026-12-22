@@ -1,0 +1,43 @@
+# Website configuration (MyST / Jupyter Book 2)
+# Preview locally:  npx mystmd start      Build:  npx mystmd build --html
+version: 1
+project:
+  id: unito-monkey-crypto-lessons
+  title: Monkey Crypto Lessons
+  description: A hands-on introduction to cryptography for CTF players, with runnable Jupyter notebooks.
+  keywords: [cryptography, CTF, RSA, AES, Diffie-Hellman, PRNG, python]
+  authors:
+    - name: Michele Scarlata
+  github: https://github.com/MicheleScarlata/Unito_MonkeyCryptoLessons
+  thumbnail: assets/social-preview.png   # link-preview image (also upload it as the GitHub social preview)
+  numbering:
+    equation: false
+  license:
+    content: CC-BY-4.0
+    code: MIT
+  exclude:
+    - private/**
+    - scripts/**
+    - .tools/**
+    - .venv/**
+    - CONTENTS.md
+  toc:
+    - file: index.md
+    - title: Lessons
+      children:
+        - file: notebooks/00_intro/00_intro.ipynb
+        - file: notebooks/01_basics/01_basics.ipynb
+        - file: notebooks/02_aes_modes/02_aes_modes.ipynb
+        - file: notebooks/03_modular/03_modular_arithmetic.ipynb
+        - file: notebooks/04_rsa_keys/04_rsa_keys_signatures.ipynb
+        - file: notebooks/05_rsa_attacks/05_rsa_attacks.ipynb
+        - file: notebooks/06_diffie_hellman/06_diffie_hellman.ipynb
+        - file: notebooks/07_prng/07_prng.ipynb
+    - file: slides.md
+site:
+  template: book-theme
+  options:
+    logo_text: 🐒 Monkey Crypto Lessons
+    favicon: assets/favicon.ico
+    style: assets/theme.css         # red / white / black palette (light + dark)
+    folders: true

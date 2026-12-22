@@ -1,0 +1,74 @@
+# ── Private material: never published ─────────────────────────────
+# CTF challenges with real flags, flag generators, challenge writeups
+private/
+
+# LaTeX sources are kept locally; only the compiled PDFs are published
+slides/**/*.tex
+# LaTeX build artifacts
+%OUTDIR%/
+*.synctex.gz
+*.aux
+*.log
+*.fdb_latexmk
+*.fls
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+
+# Helper scripts that are full solutions to third-party platform challenges
+# (CryptoHack / OliCyber ask not to publish solutions). Remove a line to publish that file.
+scripts/lecture00/class.py
+scripts/lecture00/02_Crypto_07.py
+scripts/lecture01/pwds_as_keys.py
+scripts/lecture01/pwds_keys_server.py
+scripts/lecture02/RSA_forLecture.py
+scripts/lecture03/ECB_Oracle_Solve.py
+# Prints the course CTFd attendance flag
+scripts/lecture02/RSA_sign_solver.py
+
+# Archives: share folders via GitHub instead
+*.zip
+*.tar.gz
+*.tgz
+
+# Secrets / flags, as a safety net anywhere in the tree
+secrets.py
+flag.txt
+*.env
+.env
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Website build output
+_build/
+node_modules/
+
+# Editors / debuggers
+.gdb_history
+*.swp
+*.swo
+.vscode/
+.DS_Store
+*:Zone.Identifier
+
+# Local tooling (mystmd installed with npm --prefix .tools)
+.tools/
+
+# Slide build inputs (only needed to compile the .tex, which is private)
+slides/common/
+slides/figures/
+
+# Maintainer notes: map of public vs private files
+CONTENTS.md
+
+# Local maintainer tools and notes (never published)
+tools/
+ROADMAP.md
+PUBLISHING.md

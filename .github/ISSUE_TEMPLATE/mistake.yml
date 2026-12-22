@@ -1,0 +1,37 @@
+name: 🐛 Report a mistake
+description: A typo, a wrong explanation, a broken exercise or a dead link
+labels: [mistake]
+body:
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where is it?
+      options:
+        - 00 · Welcome
+        - 01 · Encodings & XOR
+        - 02 · AES modes of operation
+        - 03 · Modular arithmetic & RSA
+        - 04 · RSA keys & signatures
+        - 05 · Attacking RSA
+        - 06 · Diffie–Hellman
+        - 07 · Randomness & PRNGs
+        - Slides
+        - Website / other
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Section or exercise
+      placeholder: e.g. "Exercise 2.2 — CBC by hand"
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: Paste the error message if a cell fails. Please don't paste full solutions of exercises.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix (optional)

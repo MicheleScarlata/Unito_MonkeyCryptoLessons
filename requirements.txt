@@ -1,0 +1,8 @@
+# Libraries used in the notebooks
+pycryptodome>=3.20
+pwntools>=4.12
+sympy>=1.12
+gmpy2>=2.1
+requests>=2.31
+# To run the notebooks locally
+jupyterlab>=4

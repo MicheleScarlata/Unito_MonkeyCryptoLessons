@@ -1,0 +1,158 @@
+/* Monkey Crypto Lessons: site colours.
+   The accent colour is chosen with the palette button in the top bar (assets/accent.js),
+   which sets <html data-accent="blue|red|green">. Blue = the MyST theme colours (default);
+   red (University of Turin colours) and green override the MyST --myst-color-* variables.
+   Notes/important boxes use the accent colour; tips use a second colour
+   (green with blue and red, blue with green). Loaded via `site.options.style` in myst.yml. */
+
+/* ── Dark mode, all accents: one neutral black background ── */
+html.dark {
+  --myst-color-bg: #111111;
+  --myst-color-bg-secondary: #1a1a1a;
+  --myst-color-surface: #222222;
+  --myst-color-surface-hover: #303030;
+  --myst-color-info-bg: #111a2e;       /* blue tint */
+  --myst-color-success-bg: #0f1d14;    /* green tint (tips) */
+  --myst-color-warning-bg: #1c1810;
+  --myst-color-danger-bg: #1d1214;
+  --myst-color-error-bg: #1d1214;
+  --myst-color-theorem-bg: #1a1a1a;
+  --myst-color-example-bg: #1a1a1a;
+  --myst-color-proof-bg: #1a1a1a;
+}
+
+/* ── red: light ── */
+html:not(.dark)[data-accent="red"] {
+  --myst-color-link: #a81a2d;
+  --myst-color-link-hover: #d8223a;
+  --myst-color-link-underline: #ec8a97;
+  --myst-color-active: #d8223a;
+  --myst-color-active-bg: #d8223a1f;
+  --myst-color-active-surface: #fdf1f3;
+  --myst-color-primary: #d8223a;
+  --myst-color-primary-hover: #a81a2d;
+  --myst-color-focus-ring: #d8223a;
+  --myst-color-focus-outline: #f3b6bf;
+  --myst-color-accent-text: #7a1120;
+  --myst-color-accent-surface: #fdf1f3;
+  --myst-color-accent-surface-border: #f3b6bf;
+  --myst-color-accent-surface-text: #7a1120;
+  --myst-color-inverse-bg: #111111;
+  --myst-color-info: #d8223a;
+  --myst-color-info-bg: #fdf1f3;
+  --myst-color-info-text: #a81a2d;
+}
+
+/* ── red: dark ── */
+html.dark[data-accent="red"] {
+  --myst-color-link: #ff6b7e;
+  --myst-color-link-hover: #ff9aa7;
+  --myst-color-link-underline: #d8223a;
+  --myst-color-active: #ff6b7e;
+  --myst-color-active-bg: #d8223a3d;
+  --myst-color-active-surface: #2a1216;
+  --myst-color-primary: #d8223a;
+  --myst-color-primary-hover: #ff6b7e;
+  --myst-color-focus-ring: #ff6b7e;
+  --myst-color-focus-outline: #ff6b7e;
+  --myst-color-accent-text: #ffd6dc;
+  --myst-color-accent-surface: #d8223a26;
+  --myst-color-accent-surface-border: #8e1324;
+  --myst-color-accent-surface-text: #ffffff;
+  --myst-color-info: #ff6b7e;
+  --myst-color-info-bg: #2a1216;
+  --myst-color-info-text: #ff6b7e;
+}
+
+/* ── green: light ── */
+html:not(.dark)[data-accent="green"] {
+  --myst-color-link: #166534;
+  --myst-color-link-hover: #15803d;
+  --myst-color-link-underline: #86d9a5;
+  --myst-color-active: #16a34a;
+  --myst-color-active-bg: #16a34a1f;
+  --myst-color-active-surface: #f0fdf4;
+  --myst-color-primary: #16a34a;
+  --myst-color-primary-hover: #166534;
+  --myst-color-focus-ring: #16a34a;
+  --myst-color-focus-outline: #bbf7d0;
+  --myst-color-accent-text: #14532d;
+  --myst-color-accent-surface: #f0fdf4;
+  --myst-color-accent-surface-border: #bbf7d0;
+  --myst-color-accent-surface-text: #14532d;
+  --myst-color-inverse-bg: #111111;
+  --myst-color-info: #16a34a;
+  --myst-color-info-bg: #f0fdf4;
+  --myst-color-info-text: #166534;
+  /* tips: blue, so they differ from the green notes */
+  --myst-color-tip: #3b82f6;
+  --myst-color-tip-bg: #eff6ff;
+  --myst-color-tip-text: #2563eb;
+}
+
+/* ── green: dark ── */
+html.dark[data-accent="green"] {
+  --myst-color-link: #4ade80;
+  --myst-color-link-hover: #86efac;
+  --myst-color-link-underline: #16a34a;
+  --myst-color-active: #4ade80;
+  --myst-color-active-bg: #16a34a3d;
+  --myst-color-active-surface: #0f2417;
+  --myst-color-primary: #16a34a;
+  --myst-color-primary-hover: #4ade80;
+  --myst-color-focus-ring: #4ade80;
+  --myst-color-focus-outline: #4ade80;
+  --myst-color-accent-text: #dcfce7;
+  --myst-color-accent-surface: #16a34a26;
+  --myst-color-accent-surface-border: #166534;
+  --myst-color-accent-surface-text: #ffffff;
+  --myst-color-info: #4ade80;
+  --myst-color-info-bg: #0f2417;
+  --myst-color-info-text: #4ade80;
+  --myst-color-tip: #3b82f6;
+  --myst-color-tip-bg: #111a2e;
+  --myst-color-tip-text: #60a5fa;
+}
+
+/* ── Admonitions: tinted header in the box's colour (MyST only colours the thin left border) ── */
+.myst-admonition-note .myst-admonition-header,
+.myst-admonition-important .myst-admonition-header {
+  background: var(--myst-color-info-bg);
+  color: var(--myst-color-info-text);
+}
+.myst-admonition-tip .myst-admonition-header {
+  background: var(--myst-color-tip-bg);
+  color: var(--myst-color-tip-text);
+}
+.myst-admonition-note, .myst-admonition-important { border-left-color: var(--myst-color-info); }
+.myst-admonition-tip { border-left-color: var(--myst-color-tip); }
+
+/* ── Accents (all three colours; they follow --myst-color-primary) ── */
+.myst-top-nav { border-bottom: 3px solid var(--myst-color-primary); }
+
+h1.myst-fm-block-title::after {          /* short bar under each page title */
+  content: ""; display: block; width: 3.5rem; height: 4px;
+  margin-top: .6rem; border-radius: 2px; background: var(--myst-color-primary);
+}
+
+.myst-card { transition: border-color .15s, box-shadow .15s; }
+.myst-card:hover { border-color: var(--myst-color-primary); box-shadow: 0 0 0 1px var(--myst-color-primary); }
+.myst-card-title { color: var(--myst-color-text); }
+
+.myst-toc-item.active { color: var(--myst-color-active); font-weight: 600; }
+
+::selection { background: color-mix(in srgb, var(--myst-color-primary) 25%, transparent); }
+
+/* ── Accent-colour button (created by assets/accent.js, next to the light/dark button) ── */
+.mcl-accent-button {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  width: 2rem; height: 2rem; margin-left: .75rem; border-radius: 9999px; cursor: pointer;
+  border: 1px solid var(--myst-color-border-strong); background: transparent;
+}
+.mcl-accent-button:hover { background: var(--myst-color-surface); }
+.mcl-accent-button:focus-visible { outline: 2px solid var(--myst-color-focus-ring); outline-offset: 2px; }
+.mcl-accent-button span {
+  width: .95rem; height: .95rem; border-radius: 9999px;
+  background: var(--myst-color-primary);
+  box-shadow: 0 0 0 2px var(--myst-color-bg), 0 0 0 3px var(--myst-color-primary);
+}
